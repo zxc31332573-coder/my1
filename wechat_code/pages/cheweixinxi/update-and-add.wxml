@@ -1,0 +1,48 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">车位编号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.cheweibianhao==true}}"  placeholder="车位编号" model:value="{{cheweibianhao}}" />
+</view>
+<view class="item-box"    bindtap="uploadcheweitupian">
+<view   class="item-label">车位图片</view>
+<image  src="{{cheweitupianPath?cheweitupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label">车位位置</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.cheweiweizhi==true}}"  placeholder="车位位置" model:value="{{cheweiweizhi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">价格（元/小时）</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.jiage==true}}"  placeholder="价格（元/小时）" model:value="{{jiage}}" />
+</view>
+<view class="item-box">
+<view class="item-label" >车位状态</view>
+<picker   class="down-item-picker"   disabled="true"   bindchange="cheweizhuangtaiChange" value="{{cheweizhuangtaiIndex}}"  range="{{cheweizhuangtaiList}}">
+<view class="down-item-picker-text">
+{{cheweizhuangtaiIndex||cheweizhuangtaiIndex==0?cheweizhuangtaiList[cheweizhuangtaiIndex]:"请选择车位状态"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label">收藏数</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.storeupNumber==true}}"  placeholder="收藏数" model:value="{{storeupNumber}}" />
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

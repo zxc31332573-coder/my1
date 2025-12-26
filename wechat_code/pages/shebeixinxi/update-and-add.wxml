@@ -1,0 +1,66 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">设备编号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.shebeibianhao==true}}"  placeholder="设备编号" model:value="{{shebeibianhao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">设备名称</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.shebeimingcheng==true}}"  placeholder="设备名称" model:value="{{shebeimingcheng}}" />
+</view>
+<view class="item-box"    bindtap="uploadshebeitupian">
+<view   class="item-label">设备图片</view>
+<image  src="{{shebeitupianPath?shebeitupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label">设备型号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.shebeixinghao==true}}"  placeholder="设备型号" model:value="{{shebeixinghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">设备位置</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.shebeiweizhi==true}}"  placeholder="设备位置" model:value="{{shebeiweizhi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">注意事项</view>
+<textarea class="item_textarea" model:value="{{zhuyishixiang}}" placeholder="注意事项"     data-info="{{zhuyishixiang}}" maxlength="300" id="zhuyishixiang"></textarea>
+</view>
+<view class="item-box">
+<view class="item-label">设备用途</view>
+<textarea class="item_textarea" model:value="{{shebeiyongtu}}" placeholder="设备用途"     data-info="{{shebeiyongtu}}" maxlength="300" id="shebeiyongtu"></textarea>
+</view>
+<view class="item-box">
+<view class="item-label">采购日期</view>
+<picker   class="down-item-picker"    mode="date" value="{{caigouriqi}}"  bindchange="caigouriqiChange" >
+<view class="down-item-picker-text">  {{caigouriqi}}</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label" >设备状态</view>
+<picker   class="down-item-picker"     bindchange="shebeizhuangtaiChange" value="{{shebeizhuangtaiIndex}}"  range="{{shebeizhuangtaiList}}">
+<view class="down-item-picker-text">
+{{shebeizhuangtaiIndex||shebeizhuangtaiIndex==0?shebeizhuangtaiList[shebeizhuangtaiIndex]:"请选择设备状态"}}
+</view>
+</picker>
+</view>
+<view class="item-box"  >
+<view class="item-label">设备详情</view>
+<com-edit class="item_edit"> </com-edit>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

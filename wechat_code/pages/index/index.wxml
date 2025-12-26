@@ -1,0 +1,107 @@
+<view class="index-container">
+    <view class="content">
+
+
+<swiper indicator-dots="{{true}}" autoplay="{{true}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='00a54e30'   indicator-active-color="00a54e"   autoplay="{{true}}"  circular="{{true}}">
+        <swiper-item class="swiper-item"  wx:for="{{swiperList}}" wx:if="{{index<=2}}" wx:key="index"     >
+            <image src="{{item.img}}" mode="aspectFill"   class="swiper-img" bind:tap="onSwiperTap" data-item="{{item}}" ></image>
+            <view   wx:if="true"  class="swiper-title">{{item.title}}</view>
+        </swiper-item>
+    </swiper>
+        <web-view  wx:if="{{swiperUrl}}" src="{{swiperUrl}}"></web-view>
+<!-- 菜单栏menu -->
+        <view wx:if="{{true}}"   class="grid-box">
+            <view wx:for="{{frontMenuList}}" wx:key="index" class="grid-box-item">
+                <view wx:if="{{item.child.length >1}}" data-item="{{item}}" bind:tap="selectTap">
+                    <text class="iconfont {{item.fontClass}} grid-icon" />
+                    <text class="item-munu">{{item.menu}}</text>
+                </view>
+
+                <view wx:else="" data-item="{{item}}" bind:tap="menuTap">
+                    <text class="iconfont {{item.fontClass}} grid-icon" />
+                    <text class="item-munu">{{item.menu}}</text>
+                </view>
+
+            </view>
+
+
+
+
+        </view>
+
+
+
+
+<view>
+
+</view>
+
+<!-- 商品推荐 -->
+<!-- 新闻资讯 -->
+<view wx:if="{{false && 1 == 3}}" class="idea newsIdea" >
+<view  class="news-box1"></view>
+<view  class="news-box2"></view>
+<view class="news-box3"></view>
+<view  class="news-box4"></view>
+</view>
+<view class="news-box">
+
+
+    <view class="news-title-box">
+        <view class="news-title-text">新闻资讯</view>
+        <text class="news-title-more" bind:tap="toNewsList">更多</text>
+    </view>
+    <!--  默认样式1ok,2ok,3ok,4ok-->
+
+<!--  默认样式5ok-->
+
+<!--  默认样式6ok-->
+
+    <!--  默认样式7ok-->
+<view class="news-list-box">
+    <view wx:for="{{newsList}}"  wx:key="index" wx:key="index">
+        <view  class="news-list-item"  wx:if="{{index%2==0}}"    bind:tap="toNewsDetail" data-id="{{item.id}}"     >
+            <image  class="list-item-image" src="{{baseURL+'/'+item.picture}}" mode="aspectFill"></image>
+            <view class="list-item-body">
+                <view class="list-item-title">{{item.title}}</view>
+                <view class="list-item-introduction">{{item.introduction}}</view>
+                <view class="list-item-time">{{item.addtime}}</view>
+            </view>
+        </view>
+        <view  wx:if="{{index%2!=0}}"    class="news-list-item-left"  bind:tap="toNewsDetail" data-id="{{item.id}}" wx:key="index">
+            <view class="list-item-body-left">
+                <view class="list-item-title-left">{{item.title}}</view>
+                <view class="list-item-introduction-left">{{item.introduction}}</view>
+                <view class="list-item-time-left">{{item.addtime}}</view>
+            </view>
+            <image   class="list-item-image-left" src="{{baseURL+'/'+item.picture}}" mode="aspectFill"></image>
+        </view>
+    </view>
+</view>
+
+
+
+
+    <!--  默认样式8ok-->
+
+
+
+</view>
+
+<!-- 系统简介 -->
+<view class='system-box'>
+<view class='system-title'>{{systemIntroductionDetail.title}}</view>
+<view class='system-subhead'>{{systemIntroductionDetail.subtitle}}</view>
+<view class='system-img-box'>
+    <image class='system-img-img1' mode="aspectFill" wx:if="{{systemIntroductionDetail.picture1}}" src="{{baseURL+systemIntroductionDetail.picture1}}" />
+    <image class='system-img-img2' mode="aspectFill" wx:if="{{systemIntroductionDetail.picture2}}" src="{{baseURL+systemIntroductionDetail.picture2}}" />
+    <image class='system-img-img3' mode="aspectFill" wx:if="{{systemIntroductionDetail.picture3}}" src="{{baseURL+systemIntroductionDetail.picture3}}" />
+</view>
+<rich-text class='system-desc' nodes="{{systemIntroductionDetail.content}}" />
+<view class='system-box1' />
+<view class='system-box2' />
+</view>
+
+
+    </view>
+</view>

@@ -1,0 +1,84 @@
+<view class="detail-container" >
+<view class="content"   bind:tap="authTap">
+<swiper indicator-dots="{{false}}" autoplay="{{false}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#f56c6c30'   indicator-active-color="#f56c6c"   autoplay="{{false}}"  circular="{{false}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"  bindtap="previewImgTap"  data-currenturl="{{baseURL + item}}"  wx:key="index">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+<view class="detail-box">
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">设备编号：</view>
+<view class="detail-item-text">{{detailList.shebeibianhao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">设备名称：</view>
+<view class="detail-item-text">{{detailList.shebeimingcheng}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">设备型号：</view>
+<view class="detail-item-text">{{detailList.shebeixinghao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">设备位置：</view>
+<view class="detail-item-text">{{detailList.shebeiweizhi}}</view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">采购日期：</view>
+<view class="detail-item-text">{{detailList.caigouriqi}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">设备状态：</view>
+<view class="detail-item-text">{{detailList.shebeizhuangtai}}</view>
+</view>
+
+
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">注意事项</view>
+<view class="detail-item-text">{{detailList.zhuyishixiang}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">设备用途</view>
+<view class="detail-item-text">{{detailList.shebeiyongtu}}</view>
+</view>
+
+
+
+<view class="textarea-box">
+<view class="textarea-label">设备详情</view>
+<view class="textarea-text">
+    <rich-text nodes="{{detailList.shebeixiangqing}}"></rich-text>
+</view>
+</view>
+
+
+</view>
+
+<view class="operate-box">
+
+
+
+
+
+
+
+
+</view>
+
+</view>
+
+
+
+
+</view>

@@ -1,0 +1,72 @@
+<view class="detail-container" >
+<view class="content"   bind:tap="authTap">
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">入场编号：</view>
+<view class="detail-item-text">{{detailList.ruchangbianhao}}</view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">价格：</view>
+<view class="detail-item-text">{{detailList.jiage}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">进场时间：</view>
+<view class="detail-item-text">{{detailList.jinchangshijian}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车牌号：</view>
+<view class="detail-item-text">{{detailList.chepaihao}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+<view class="operate-box">
+
+<view   wx:if="{{chuchangxinxiisAuthFront}}"  >
+    <button class="common-btn"   data-info="chuchangxinxi,'','',''" bind:tap="onAcrossTap" >
+出场</button>
+</view>
+<view wx:else="">
+    <button class="common-btn" wx:if="{{isAuthchuchangxinxi}}"  data-info="chuchangxinxi,'','',''" bind:tap="onAcrossTap" >
+        出场</button>
+</view>
+
+
+
+
+
+
+
+</view>
+
+</view>
+
+
+
+
+</view>

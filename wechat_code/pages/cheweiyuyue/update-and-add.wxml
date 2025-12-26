@@ -1,0 +1,70 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">车位编号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.cheweibianhao==true}}"  placeholder="车位编号" model:value="{{cheweibianhao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">车位位置</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.cheweiweizhi==true}}"  placeholder="车位位置" model:value="{{cheweiweizhi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">预约时间段</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yuyueshijianduan==true}}"  placeholder="预约时间段" model:value="{{yuyueshijianduan}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">预约时间</view>
+<view class="down-item-picker"  bindtap="onyuyueshijianTap">
+<view class="item-input" >{{yuyueshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showyuyueshijian}}" bind:dateHandler="yuyueshijianTap"></com-date>
+<view class="item-box">
+<view class="item-label">价格</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.jiage==true}}"  placeholder="价格" model:value="{{jiage}}" />
+</view>
+<view class="item-box">
+<view class="item-label">用户账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">用户姓名</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+</view>
+<view class="item-box">
+<view class="item-label">车牌号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.chepaihao==true}}"  placeholder="车牌号" model:value="{{chepaihao}}" />
+</view>
+<view class="item-box"    bindtap="uploadcheweitupian">
+<view   class="item-label">车位图片</view>
+<image  src="{{cheweitupianPath?cheweitupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box">
+<view class="item-label" >状态</view>
+<picker   class="down-item-picker"     bindchange="zhuangtaiChange" value="{{zhuangtaiIndex}}"  range="{{zhuangtaiList}}">
+<view class="down-item-picker-text">
+{{zhuangtaiIndex||zhuangtaiIndex==0?zhuangtaiList[zhuangtaiIndex]:"请选择状态"}}
+</view>
+</picker>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

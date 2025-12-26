@@ -1,0 +1,41 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">车位编号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.cheweibianhao==true}}"  placeholder="车位编号" model:value="{{cheweibianhao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">车位位置</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.cheweiweizhi==true}}"  placeholder="车位位置" model:value="{{cheweiweizhi}}" />
+</view>
+<view class="item-box">
+<view class="item-label">预约时间</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yuyueshijian==true}}"  placeholder="预约时间" model:value="{{yuyueshijian}}" />
+</view>
+<view class="item-box">
+<view class="item-label">价格</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.jiage==true}}"  placeholder="价格" model:value="{{jiage}}" />
+</view>
+<view class="item-box">
+<view class="item-label">取消时间</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.quxiaoshijian==true}}"  placeholder="取消时间" model:value="{{quxiaoshijian}}" />
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

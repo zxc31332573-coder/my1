@@ -1,0 +1,164 @@
+/* pages/custom-chat/custom-chat.wxss */
+.chat-container {
+background-color: rgb(241, 241, 241);
+height: 100vh;
+width: 100vw-20rpx;
+position: relative;
+padding: 0 20rpx;
+}
+
+.conversation {
+max-height: 92vh;
+overflow: hidden;
+}
+
+.counterpart,
+.myself {
+min-height: 8vh;
+display: flex;
+align-items: center;
+}
+
+.counterpart {
+justify-content: flex-start;
+}
+
+.myself {
+justify-content: flex-end;
+}
+
+
+.left {
+left: -9px;
+background-color: #fff;
+}
+
+.right,
+.left {
+transform: rotate(45deg);
+position: absolute;
+display: inline-block;
+width: 34rpx;
+height: 30rpx;
+top: 26rpx;
+}
+
+.right {
+right: -6px;
+background-color: #39b54a;
+color: #fff;
+}
+
+.myself-information {
+color: #fff;
+letter-spacing: 2rpx;
+white-space: pre-wrap; /* 设置文本换行方式 */
+line-height: 60rpx;
+word-break: break-all;
+white-space: pre-warp;
+}
+
+.information {
+background-color: #fff;
+
+}
+
+.information,
+.myself-information {
+position: relative;
+color: #333;
+padding: 20rpx;
+border-radius: 10rpx;
+min-width: 4vw;
+min-height: 3vh;
+
+}
+
+.information {
+margin: 20rpx 20rpx 20rpx 123rpx;
+}
+
+.myself-information {
+margin: 20rpx 123rpx 20rpx 20rpx;
+}
+
+.myself-information {
+background-color: #39b54a;
+}
+
+.avatar {
+position: absolute;
+width: 12vw;
+height: 7vh;
+border-radius: 10rpx;
+}
+
+.my-avatar {
+position: absolute;
+width: 12vw;
+height: 7vh;
+border-radius: 10rpx;
+top: 12px;
+}
+
+.myself {
+position: relative;
+display: flex;
+}
+
+
+.send {
+position: fixed;
+background-color: rgb(255, 255, 255);
+bottom: 0;
+right: 0;
+width: 100vw;
+display: flex;
+flex-direction: column;
+color: white;
+letter-spacing: 2rpx;
+
+}
+
+.select-file,
+.service {
+height: 6vh;
+background-color: rgb(228, 173, 72);
+text-align: center;
+line-height: 6vh;
+}
+
+.jiahao,
+.sendBtn {
+height: 5vh;
+line-height: 5vh;
+letter-spacing: 2rpx;
+}
+
+.jiahao {
+width: 8vw;
+margin-left: 20rpx;
+}
+
+input {
+flex: 1;
+margin: 0 10rpx;
+}
+
+.sendBtn {
+width: 13vw;
+margin-right: 20rpx;
+text-align: center;
+background-color: #39b54a;
+color: #fff;
+font-size: 24rpx;
+border-radius: 10rpx;
+}
+
+
+
+.send-box {
+background-color: pink;
+width: 100vw;
+height: inherit;
+}

@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "rating":"/component/rating/index",
+    "com-video": "/component/com-video/com-video",
+    "com-popup": "/component/com-popup/com-popup"
+  },
+  "navigationBarTitleText": "出场信息",
+  "navigationBarBackgroundColor":"#00A54E",
+  "navigationBarTextStyle": "white"
+}

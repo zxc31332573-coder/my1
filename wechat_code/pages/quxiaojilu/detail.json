@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "rating":"/component/rating/index",
+    "com-video": "/component/com-video/com-video",
+    "com-popup": "/component/com-popup/com-popup"
+  },
+  "navigationBarTitleText": "取消记录",
+  "navigationBarBackgroundColor":"#00A54E",
+  "navigationBarTextStyle": "white"
+}

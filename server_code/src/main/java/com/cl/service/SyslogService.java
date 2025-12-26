@@ -1,0 +1,33 @@
+package com.cl.service;
+
+import com.baomidou.mybatisplus.mapper.Wrapper;
+import com.baomidou.mybatisplus.service.IService;
+import com.cl.entity.SyslogEntity;
+import com.cl.entity.view.SyslogView;
+import com.cl.utils.PageUtils;
+import org.apache.ibatis.annotations.Param;
+
+import java.util.List;
+import java.util.Map;
+
+
+/**
+ * 操作日志
+ *
+ * @author
+ * @email
+ * @date 2025-02-17 10:09:59
+ */
+public interface SyslogService extends IService<SyslogEntity> {
+
+    PageUtils queryPage(Map<String, Object> params);
+
+    List<SyslogView> selectListView(Wrapper<SyslogEntity> wrapper);
+
+    SyslogView selectView(@Param("ew") Wrapper<SyslogEntity> wrapper);
+
+    PageUtils queryPage(Map<String, Object> params, Wrapper<SyslogEntity> wrapper);
+
+
+}
+

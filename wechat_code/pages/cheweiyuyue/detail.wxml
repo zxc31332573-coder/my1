@@ -1,0 +1,128 @@
+<view class="detail-container" >
+<view class="content"   bind:tap="authTap">
+<swiper indicator-dots="{{false}}" autoplay="{{false}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#f56c6c30'   indicator-active-color="#f56c6c"   autoplay="{{false}}"  circular="{{false}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"  bindtap="previewImgTap"  data-currenturl="{{baseURL + item}}"  wx:key="index">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车位编号：</view>
+<view class="detail-item-text">{{detailList.cheweibianhao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">车位位置：</view>
+<view class="detail-item-text">{{detailList.cheweiweizhi}}</view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">预约时间段：</view>
+<view class="detail-item-text">{{detailList.yuyueshijianduan}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">预约时间：</view>
+<view class="detail-item-text">{{detailList.yuyueshijian}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">价格：</view>
+<view class="detail-item-text">{{detailList.jiage}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车牌号：</view>
+<view class="detail-item-text">{{detailList.chepaihao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">状态：</view>
+<view class="detail-item-text">{{detailList.zhuangtai}}</view>
+</view>
+
+
+
+
+
+<view  class="detail-item-box">
+<view class="detail-item-label">审核状态：</view>
+<view wx:if="{{detailList.sfsh=='是'}}" class="text" class="detail-item-text">通过</view>
+<view wx:if="{{detailList.sfsh=='否'}}" class="text" class="detail-item-text">不通过</view>
+<view wx:if="{{detailList.sfsh=='待审核'}}" class="text" class="detail-item-text">待审核</view>
+</view>
+<view class="detail-item-box"   wx:if="{{isAuth ||isAuthFront }}" >
+<view class="detail-item-label">回复内容</view>
+<view class="detail-item-text">{{detailList.shhf}}</view>
+</view>
+
+
+
+
+
+</view>
+
+<view class="operate-box">
+
+<view   wx:if="{{quxiaojiluisAuthFront}}"  >
+    <button class="common-btn"   data-info="quxiaojilu,'否','zhuangtai','已取消',zhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+取消</button>
+</view>
+<view wx:else="">
+    <button class="common-btn" wx:if="{{isAuthquxiaojilu}}"  data-info="quxiaojilu,'否','zhuangtai','已取消',zhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+        取消</button>
+</view>
+
+
+
+
+
+<button  class="common-btn" wx:if="{{isAuth}}" bind:tap="onSHTap" >审核</button>
+<button  class="common-btn" wx:if="{{isAuthFront}}" bind:tap="onSHTap" >审核</button>
+
+
+</view>
+
+</view>
+
+
+
+<com-popup id="bottomFrame" className="reply-popup">
+<view style="padding: 10px;display: flex;justify-content: space-between;flex-wrap: wrap;">
+<view style="width: 100%;margin: 20rpx;text-align: center;">
+    <picker   class="down-item-picker"     bindchange="sfshChange" value="{{sfshIndex}}"  range="{{sfshOptions}}">
+        <view class="down-item-picker-text">
+            {{sfshIndex||sfshIndex==0?sfshOptions[sfshIndex]:"选择审核结果"}}
+        </view>
+    </picker>
+</view>
+<textarea style="max-height: 88rpx;margin-bottom: 20rpx;" model:value="{{shhf}}" placeholder="审核回复"></textarea>
+<view style="display: flex;justify-content: space-between;text-align: center;width: 100%;align-items: center;">
+    <button bind:tap="canlreply" style="height: 88rpx;line-height: 88rpx;color:#999">取消</button>
+    <button bind:tap="reply"style="background:#0f8cdc;color:#fff;height:88rpx;line-height: 88rpx;">确认</button>
+</view>
+</view>
+</com-popup>
+
+</view>

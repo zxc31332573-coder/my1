@@ -1,0 +1,37 @@
+<view class="chat-container">
+    <scroll-view class="conversation" scroll-y="true" scroll-into-view="{{currentIndex}}">
+
+        <view id="{{'i'+index}}" wx:for="{{chatHistory}}" wx:key="{{index}}">
+            <!-- 显示 ask 的部分 -->
+            <view wx:if="{{item.ask !== ''}}" class="myself">
+                <image class="my-avatar" src="{{avatarurl}}" mode="aspectFill" />
+                <view class="myself-information">
+                    <rich-text nodes="{{item.ask}}"></rich-text>
+                    <view class="right"></view>
+                </view>
+            </view>
+
+            <!-- 显示 reply 的部分 -->
+    <view wx:if="{{ item.reply !== ''}}" class="counterpart">
+          <image class="avatar" src="http://clfile.zggen.cn/20250121/eba896e2a3f44fa0aba83f6e4cc50095.jpg" style="border-radius: 10px;" mode="aspectFill" />
+                <view class="information">
+                    <rich-text nodes="{{item.reply}}"></rich-text>
+                    <view class="left"></view>
+                </view>
+            </view>
+            <!-- 如果 isreply 为真但 reply 为空，可以显示一个提示 -->
+        </view>
+    </scroll-view>
+    <view class="send">
+        <view style="display: flex; min-height: 8vh;justify-content: space-between; align-items: center; ">
+            <input type="text" model:value="{{content}}" style="color: black;" />
+            <view class="sendBtn" bind:tap="sendTap">发送</view>
+        </view>
+        <view wx:if="{{isShow}}" style="height: 14vh; display: flex;justify-content:space-around;flex-direction: column;">
+            <view class="select-file" bind:tap="selectFileTap">选择文件</view>
+            <view class="service" bindtap="intelligentService">{{serviceText}}</view>
+
+        </view>
+
+    </view>
+</view>

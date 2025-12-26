@@ -1,0 +1,248 @@
+/* pages/login/login.wxss */
+/* 驼峰转化函数 */
+
+.login-container{
+padding
+:12px 12px 12px 12px;
+min-height
+:100vh;
+background
+:url(http://clfile.zggen.cn/20241012/e9ac0edaa3e64606ae91862279c4040f.jpg) no-repeat center top / cover;
+height
+:auto;
+}
+.login-container{
+background-image: url("http://clfile.zggen.cn/20241012/e9ac0edaa3e64606ae91862279c4040f.jpg");
+}
+.content{
+overflow: hidden;
+padding
+:24px 24px 12px 24px;
+margin
+:30px 0 0 0;
+border-radius
+:10px;
+text-align
+:center;
+background
+:#ffffff;
+display
+:block;
+width
+:100%;
+height
+:auto;
+}
+.avatar{
+width
+:80px;
+margin
+:0 auto 12px auto;
+border-radius
+:4px;
+display
+:none;
+height
+:80px;
+}
+.box{
+width
+:100%;
+margin
+:0 0 12px 0;
+text-align
+:left;
+height
+:auto;
+}
+input{
+width:90%!important;
+border
+:1px solid #dddddd;
+padding
+:0px 12px 0 12px;
+margin
+:0 0 0 0;
+color
+:#000;
+border-radius
+:0px;
+background
+:#fff;
+border-width
+:0 0 1px 0;
+width
+:100%;
+font-size
+:14px;
+height
+:44px;
+}
+
+.section {
+padding:0!important;
+border
+:1px solid #dddddd;
+padding
+:0px 12px 0 12px;
+margin
+:0 0 12px 0;
+text-align
+:left;
+border-width
+:0 0 1px 0;
+width
+:100%;
+height
+:auto;
+}
+.picker-text{
+width
+:100%;
+line-height
+:44px;
+font-size
+:14px;
+color
+:#767676;
+text-align
+:left;
+max-width: calc(100% - 48rpx)!important;
+padding: 0 24rpx 0 24rpx;
+}
+.login-btn{
+border
+:0;
+padding
+:0 0 0 0;
+margin
+:12px 0 12px 0;
+color
+:#fff;
+border-radius
+:8px;
+background
+:#00a54e;
+width
+:auto;
+letter-spacing
+:2px;
+line-height
+:40px;
+font-size
+:16px;
+min-width
+:120px;
+height
+:40px;
+}
+.face-btn{
+border
+:0;
+padding
+:0 0 0 0;
+margin
+:12px 0 12px 0;
+color
+:#fff;
+border-radius
+:8px;
+background
+:#00a54e;
+width
+:auto;
+letter-spacing
+:2px;
+line-height
+:40px;
+font-size
+:16px;
+min-width
+:120px;
+height
+:40px;
+text-align: center;
+}
+.box2{
+width
+:100%;
+margin
+:6px 0 12px 0;
+flex-wrap
+:wrap;
+display
+:flex;
+height
+:auto;
+}
+.forgot-password,.face-recognition{
+color
+:#999;
+padding
+:0 4px 0 4px;
+font-size
+:14px;
+}
+.register-btn{
+color
+:#999;
+padding
+:0 4px 0 4px;
+font-size
+:14px;
+}
+
+.code-box{
+width
+:100%;
+margin
+:0 0 12px 0;
+flex-wrap
+:wrap;
+text-align
+:left;
+display
+:flex;
+height
+:auto;
+}
+.code-input{
+border
+:1px solid #dddddd;
+padding
+:0 12px 0 12px;
+margin
+:0 0 0 0;
+color
+:#000;
+background
+:#fff;
+border-width
+:0 0 1px 0;
+width
+:calc(100% - 84px);
+font-size
+:14px;
+height
+:44px;
+width: calc(100% - 258rpx)!important;
+}
+
+.img-code {
+border: 2rpx solid #eeeeee;
+border-radius: 60rpx;
+height: 88rpx;
+width: 30%;
+display: flex;
+justify-content: center;
+}
+
+#captchaCanvas {
+left: 2rpx;
+font-size: 12px;
+top: -6px;
+padding: 0 20rpx;
+}
+
+
+

@@ -1,0 +1,94 @@
+<view class="detail-container" >
+<view class="content"   bind:tap="authTap">
+<swiper indicator-dots="{{false}}" autoplay="{{false}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#f56c6c30'   indicator-active-color="#f56c6c"   autoplay="{{false}}"  circular="{{false}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"  bindtap="previewImgTap"  data-currenturl="{{baseURL + item}}"  wx:key="index">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+<view class="detail-box">
+
+
+
+
+
+
+
+
+
+
+
+
+
+<view class="price-box">
+<view  wx:if="{{islike}}" class="iconfont icon-likefill1  storeUp"  bind:tap="cancelLikeTap"></view>
+<view wx:else="" class="iconfont   icon-likeline2 cancel-storeUp"   bind:tap="likeTap"></view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车位编号：</view>
+<view class="detail-item-text">{{detailList.cheweibianhao}}</view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车位位置：</view>
+<view class="detail-item-text">{{detailList.cheweiweizhi}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">价格（元/小时）：</view>
+<view class="detail-item-text">{{detailList.jiage}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车位状态：</view>
+<view class="detail-item-text">{{detailList.cheweizhuangtai}}</view>
+</view>
+
+<view class="detail-item-box" >
+<view class="detail-item-label">收藏数：</view>
+<view class="detail-item-text">{{detailList.storeupNumber}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+<view class="operate-box">
+
+<view   wx:if="{{cheweiyuyueisAuthFront}}"  >
+    <button class="common-btn"   data-info="cheweiyuyue,'','cheweizhuangtai','已停车',cheweizhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+预约</button>
+</view>
+<view wx:else="">
+    <button class="common-btn" wx:if="{{isAuthcheweiyuyue}}"  data-info="cheweiyuyue,'','cheweizhuangtai','已停车',cheweizhuangtaiCrossSelect[0]" bind:tap="onAcrossTap" >
+        预约</button>
+</view>
+
+
+
+
+
+
+
+</view>
+
+</view>
+
+
+
+
+</view>

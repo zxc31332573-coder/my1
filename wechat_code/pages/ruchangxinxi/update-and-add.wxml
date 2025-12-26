@@ -1,0 +1,50 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">入场编号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.ruchangbianhao==true}}"  placeholder="入场编号" model:value="{{ruchangbianhao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">价格</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.jiage==true}}"  placeholder="价格" model:value="{{jiage}}" />
+</view>
+<view class="item-box"  >
+<view class="item-label">进场时间</view>
+<view class="down-item-picker"  bindtap="onjinchangshijianTap">
+<view class="item-input" >{{jinchangshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showjinchangshijian}}" bind:dateHandler="jinchangshijianTap"></com-date>
+<view class="item-box">
+<view class="item-label" >用户账号</view>
+<picker   class="down-item-picker"     bindchange="yonghuzhanghaoChange" value="{{yonghuzhanghaoIndex}}"  range="{{yonghuzhanghaoList}}">
+<view class="down-item-picker-text">
+{{yonghuzhanghaoIndex||yonghuzhanghaoIndex==0?yonghuzhanghaoList[yonghuzhanghaoIndex]:"请选择用户账号"}}
+</view>
+</picker>
+</view>
+<view class="item-box">
+<view class="item-label">车牌号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.chepaihao==true}}"  placeholder="车牌号" model:value="{{chepaihao}}" />
+</view>
+<view class="item-box"    bindtap="uploadchepaitupian">
+<view   class="item-label">车牌图片</view>
+<image  src="{{chepaitupianPath?chepaitupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

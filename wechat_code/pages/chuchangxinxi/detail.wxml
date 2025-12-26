@@ -1,0 +1,87 @@
+<view class="detail-container" >
+<view class="content"   bind:tap="authTap">
+<swiper indicator-dots="{{false}}" autoplay="{{false}}" interval="{{5000}}" class="swiper" vertical="{{false}}" interval="{{5000}}" duration="{{500}}"  indicator-color='#f56c6c30'   indicator-active-color="#f56c6c"   autoplay="{{false}}"  circular="{{false}}">
+<swiper-item class="swiper-item"  wx:for="{{picture}}"  bindtap="previewImgTap"  data-currenturl="{{baseURL + item}}"  wx:key="index">
+    <image src="{{baseURL+item}}" mode="aspectFit"   class="swiper-img"></image>
+    <view   wx:if="$conf.menu.flag"  class="swiper-title">{{item.title}}</view>
+</swiper-item>
+</swiper>
+<view class="detail-box">
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">订单编号：</view>
+<view class="detail-item-text">{{detailList.dingdanbianhao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车牌号：</view>
+<view class="detail-item-text">{{detailList.chepaihao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">出场时间：</view>
+<view class="detail-item-text">{{detailList.chuchangshijian}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">价格：</view>
+<view class="detail-item-text">{{detailList.jiage}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">停车时长：</view>
+<view class="detail-item-text">{{detailList.tingcheshizhang}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">停车费用：</view>
+<view class="detail-item-text">{{detailList.tingchefeiyong}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">进场时间：</view>
+<view class="detail-item-text">{{detailList.jinchangshijian}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+<view class="operate-box">
+
+
+
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='支付'}}">支付</button>
+<button class="pay" bind:tap="onPayTap" wx:if="{{detailList.ispay=='未支付'}}">支付</button>
+<button class="pay"  wx:if="{{detailList.ispay=='已支付'}}">已支付</button>
+
+
+
+
+
+
+</view>
+
+</view>
+
+
+
+
+</view>

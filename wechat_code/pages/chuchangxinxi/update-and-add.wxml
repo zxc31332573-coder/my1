@@ -1,0 +1,68 @@
+
+<view class="update-container">
+<view class="content">
+<view class="form-box">
+<view class="item-box">
+<view class="item-label">订单编号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.dingdanbianhao==true}}"  placeholder="订单编号" model:value="{{dingdanbianhao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">车牌号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.chepaihao==true}}"  placeholder="车牌号" model:value="{{chepaihao}}" />
+</view>
+<view class="item-box"    bindtap="uploadchepaitupian">
+<view   class="item-label">车牌图片</view>
+<image  src="{{chepaitupianPath?chepaitupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+<view class="item-box"  >
+<view class="item-label">出场时间</view>
+<view class="down-item-picker"  bindtap="onchuchangshijianTap">
+<view class="item-input" >{{chuchangshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showchuchangshijian}}" bind:dateHandler="chuchangshijianTap"></com-date>
+<view class="item-box">
+<view class="item-label">用户账号</view>
+<input  class="item-input"
+type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+</view>
+<view class="item-box">
+<view class="item-label">价格</view>
+<input  class="item-input"
+bindinput="tingcheshizhang"
+bindinput="tingchefeiyong"
+type="text"  disabled="{{ro.jiage==true}}"  placeholder="价格" model:value="{{jiage}}" />
+</view>
+<view  class="item-box">
+<view  class="item-label">停车时长</view>
+<view  class="item-text">
+{{tingcheshizhang}}
+</view>
+</view>
+<view  class="item-box">
+<view  class="item-label">停车费用</view>
+<view  class="item-text">
+{{tingchefeiyong}}
+</view>
+</view>
+<view class="item-box"  >
+<view class="item-label">进场时间</view>
+<view class="down-item-picker"  bindtap="onjinchangshijianTap">
+<view class="item-input" >{{jinchangshijian}}</view>
+</view>
+</view>
+<com-date isShowPicker="{{showjinchangshijian}}" bind:dateHandler="jinchangshijianTap"></com-date>
+
+</view>
+
+
+<view class="btn-box">
+<button     class="submit-btn" bindtap="submit">提交</button>
+</view>
+
+
+</view>
+
+</view>

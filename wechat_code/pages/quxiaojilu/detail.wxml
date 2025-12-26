@@ -1,0 +1,69 @@
+<view class="detail-container" >
+<view class="content"   bind:tap="authTap">
+<view class="detail-box">
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车位编号：</view>
+<view class="detail-item-text">{{detailList.cheweibianhao}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">车位位置：</view>
+<view class="detail-item-text">{{detailList.cheweiweizhi}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">预约时间：</view>
+<view class="detail-item-text">{{detailList.yuyueshijian}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">价格：</view>
+<view class="detail-item-text">{{detailList.jiage}}</view>
+</view>
+
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">取消时间：</view>
+<view class="detail-item-text">{{detailList.quxiaoshijian}}</view>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+</view>
+
+<view class="operate-box">
+
+
+
+
+
+
+
+
+</view>
+
+</view>
+
+
+
+
+</view>
